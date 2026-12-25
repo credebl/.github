@@ -4,7 +4,7 @@
 
 [![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=credebl)](https://insights.linuxfoundation.org/project/credebl) [![LFX Contributors](https://insights.linuxfoundation.org/api/badge/contributors?project=credebl)](https://insights.linuxfoundation.org/project/credebl) [![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?project=credebl)](https://insights.linuxfoundation.org/project/credebl)
 
-CREDEBL is an open source, population-scale platform for **Decentralized Identity (DID)** and **Verifiable Credentials (VC)** management, and a project of the [Linux Foundation Decentralized Trust](https://www.lfdecentralizedtrust.org).
+CREDEBL, a [Linux Foundation Decentralized Trust](https://www.lfdecentralizedtrust.org) project, originally contributed and maintained by AYANWORKS, is an open source, population-scale platform for **Decentralized Identity (DID)** and **Verifiable Credentials (VC)** management.
 
 [Website](https://credebl.id) · [Documentation](https://docs.credebl.id) · [LFDT project page](https://www.lfdecentralizedtrust.org/projects/credebl)
 

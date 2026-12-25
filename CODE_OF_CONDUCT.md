@@ -1,6 +1,6 @@
 # CREDEBL Code of Conduct
 
-CREDEBL is a collaborative project at Blockster Labs Private Limited. It is an open-source and open
+CREDEBL, a Linux Foundation Decentralized Trust project, originally contributed and maintained by AYANWORKS, is an open-source and open
 community project where participants choose to work together, and in that process experience
 differences in language, location, nationality, and experience. In such a diverse environment,
 misunderstandings and disagreements happen, which in most cases can be resolved informally. In rare
@@ -145,7 +145,7 @@ and any kind of face-to-face meetings or discussions.
 
 ## Incident Procedure
 
-To report incidents or to appeal reports of incidents, send email to info@blockster.global. Please include any
+To report incidents or to appeal reports of incidents, send email to credebl-support@ayanworks.com. Please include any
 available relevant information, including links to any publicly accessible material relating to the
 matter. Every effort will be taken to ensure a safe and collegial environment in which to
 collaborate on matters relating to the Project. In order to protect the community, the Project
