@@ -145,7 +145,7 @@ and any kind of face-to-face meetings or discussions.
 
 ## Incident Procedure
 
-To report incidents or to appeal reports of incidents, send email to info@blockster.global. Please include any
+To report incidents or to appeal reports of incidents, send email to credebl-support@ayanworks.com. Please include any
 available relevant information, including links to any publicly accessible material relating to the
 matter. Every effort will be taken to ensure a safe and collegial environment in which to
 collaborate on matters relating to the Project. In order to protect the community, the Project
