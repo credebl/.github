@@ -1,6 +1,6 @@
 # CREDEBL Code of Conduct
 
-CREDEBL is a collaborative project at AYANWORKS. It is an open-source and open
+CREDEBL, a Linux Foundation Decentralized Trust project, originally contributed and maintained by AYANWORKS, is an open-source and open
 community project where participants choose to work together, and in that process experience
 differences in language, location, nationality, and experience. In such a diverse environment,
 misunderstandings and disagreements happen, which in most cases can be resolved informally. In rare

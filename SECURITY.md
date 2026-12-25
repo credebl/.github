@@ -1,6 +1,6 @@
 # CREDEBL Security Policy
 
-CREDEBL is a Digital Public Good maintained by AYANWORKS. It is used to issue, hold and verify digital credentials, so we take security and privacy reports seriously.
+CREDEBL, a Linux Foundation Decentralized Trust project, originally contributed and maintained by AYANWORKS, is a Digital Public Good. It is used to issue, hold and verify digital credentials, so we take security and privacy reports seriously.
 
 This policy applies to all repositories in the [CREDEBL organisation](https://github.com/credebl), unless a repository has its own `SECURITY.md`.
 
