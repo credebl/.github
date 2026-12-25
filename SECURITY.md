@@ -25,8 +25,8 @@ Please include what you can:
 
 | Step | Target |
 | --- | --- |
-| We acknowledge your report | within 3 working days |
-| We tell you whether we can confirm it, and its severity | within 10 working days |
+| We acknowledge your report | within 5 working days |
+| We tell you whether we can confirm it, and its severity | within 15 working days |
 | We update you on progress | at least every 14 days |
 
 We rate severity with CVSS and aim to fix critical and high severity problems first. Some fixes take longer than others; we will tell you the expected timeline.
